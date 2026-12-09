@@ -8,6 +8,7 @@ Leetcode problem solutions
 | ------- |
 | [0056-merge-intervals](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0136-single-number](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0704-binary-search](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0704-binary-search) |
 | [1539-kth-missing-positive-number](https://github.com/Akanksha-Ceris/Leetcode/tree/master/1539-kth-missing-positive-number) |
@@ -149,4 +150,8 @@ Leetcode problem solutions
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0148-sort-list) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
