@@ -85,6 +85,7 @@ Leetcode problem solutions
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/Akanksha-Ceris/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1922-count-good-numbers](https://github.com/Akanksha-Ceris/Leetcode/tree/master/1922-count-good-numbers) |
@@ -118,6 +119,7 @@ Leetcode problem solutions
 | ------- |
 | [0050-powx-n](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/Akanksha-Ceris/Leetcode/tree/master/1922-count-good-numbers) |
@@ -154,4 +156,5 @@ Leetcode problem solutions
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
