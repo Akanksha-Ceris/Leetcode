@@ -11,6 +11,7 @@ Leetcode problem solutions
 | [0136-single-number](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0704-binary-search](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0704-binary-search) |
+| [1480-running-sum-of-1d-array](https://github.com/Akanksha-Ceris/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1539-kth-missing-positive-number](https://github.com/Akanksha-Ceris/Leetcode/tree/master/1539-kth-missing-positive-number) |
 | [2270-number-of-ways-to-split-array](https://github.com/Akanksha-Ceris/Leetcode/tree/master/2270-number-of-ways-to-split-array) |
 ## Binary Search
@@ -66,6 +67,7 @@ Leetcode problem solutions
 ## Prefix Sum
 |  |
 | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Akanksha-Ceris/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [2270-number-of-ways-to-split-array](https://github.com/Akanksha-Ceris/Leetcode/tree/master/2270-number-of-ways-to-split-array) |
 ## Stack
 |  |
