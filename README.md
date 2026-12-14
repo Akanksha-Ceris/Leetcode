@@ -10,6 +10,7 @@ Leetcode problem solutions
 | [0088-merge-sorted-array](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0217-contains-duplicate](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0217-contains-duplicate) |
 | [0704-binary-search](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0704-binary-search) |
 | [1480-running-sum-of-1d-array](https://github.com/Akanksha-Ceris/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1539-kth-missing-positive-number](https://github.com/Akanksha-Ceris/Leetcode/tree/master/1539-kth-missing-positive-number) |
@@ -81,6 +82,7 @@ Leetcode problem solutions
 | [0056-merge-intervals](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0148-sort-list) |
+| [0217-contains-duplicate](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 ## Math
@@ -98,6 +100,7 @@ Leetcode problem solutions
 | [0142-linked-list-cycle-ii](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0205-isomorphic-strings](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0205-isomorphic-strings) |
+| [0217-contains-duplicate](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 ## String Matching
