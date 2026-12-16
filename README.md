@@ -6,6 +6,7 @@ Leetcode problem solutions
 ## Array
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0016-3sum-closest) |
 | [0056-merge-intervals](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0136-single-number) |
@@ -26,6 +27,7 @@ Leetcode problem solutions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0016-3sum-closest](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0016-3sum-closest) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0088-merge-sorted-array](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0125-valid-palindrome) |
@@ -80,6 +82,7 @@ Leetcode problem solutions
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0016-3sum-closest) |
 | [0056-merge-intervals](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/Akanksha-Ceris/Leetcode/tree/master/0148-sort-list) |
